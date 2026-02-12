@@ -6,5 +6,7 @@
 
 body{
     text-align: center;
-    
+    color: black;
+    background-color: pink;
+    margin: 100px;
 }
